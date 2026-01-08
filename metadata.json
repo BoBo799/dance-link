@@ -1,0 +1,8 @@
+{
+  "name": "DANCE-LINK",
+  "description": "A premium matchmaking platform for high-end dance performances, connecting luxury brands with elite artists through a cinematic and minimalist interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
